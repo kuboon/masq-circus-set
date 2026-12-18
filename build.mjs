@@ -43,7 +43,7 @@ await writeFile(
 <html lang="ja">
 	<head>
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content" />
 		<title>${esc(set.name)} — マスカレードのキャラクターセット</title>
 		<meta name="description" content="${esc(set.tagline)}" />
 		<style>
